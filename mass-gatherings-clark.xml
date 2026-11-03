@@ -5,7 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings-clark.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 27 Oct 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 03 Nov 2026 14:00:00 +0000</lastBuildDate>
     <item>
       <title>SEMA Show, Las Vegas (Clark County), Nov 3-6, 2026 (Confidence: Moderate)</title>
       <link>https://www.semashow.com/why-exhibit</link>
@@ -75,6 +75,27 @@
       <description>Venue capacity is about 65,000 for 1 day. NFL games use about 62,500 fixed seats, per Las Vegas Stadium Authority documents reported by the Review-Journal. This is venue capacity, not a game count. Expect more routine traveler medical calls, busier EDs near the stadium, cold evening exposure, and rideshare and taxi shortages after the game. Restaurants will be crowded. (Confidence: Moderate)</description>
       <guid isPermaLink="false">raiders-broncos-2026-12-20</guid>
       <pubDate>Tue, 27 Oct 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Raiders vs. Titans at Allegiant Stadium, Las Vegas (Clark County), Dec 27, 2026 (Confidence: Moderate)</title>
+      <link>https://www.raiders.com/news/game-by-game-breakdown-raiders-2026-schedule-release-nfl-allegiant-stadium</link>
+      <description>Venue capacity is about 65,000 for 1 day. NFL games use about 62,500 fixed seats, per Las Vegas Stadium Authority documents reported by the Review-Journal. This is venue capacity, not a game count. Expect more routine traveler medical calls, busier EDs near the stadium, cold evening exposure, and rideshare and taxi shortages after the game. Restaurants will be crowded in holiday week. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">raiders-titans-2026-12-27</guid>
+      <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Las Vegas Bowl, Las Vegas (Clark County), Dec 31, 2026 (Confidence: Moderate)</title>
+      <link>https://en.wikipedia.org/wiki/2025_Las_Vegas_Bowl</link>
+      <description>Last year's game drew 38,879 for 1 day, per a Wikipedia game page. No 2026 figure yet, and the teams are not set. The game kicks off at 12:45 pm on New Year's Eve at Allegiant Stadium, ahead of the Strip celebration. Expect more routine traveler medical calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">las-vegas-bowl-2026-12-31</guid>
+      <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Year's Eve on the Strip, Las Vegas (Clark County), Dec 31, 2026-Jan 1, 2027 (Confidence: Moderate)</title>
+      <link>https://www.reviewjournal.com/business/tourism/record-crowds-expected-in-las-vegas-for-americas-party-kickoff-3599683/</link>
+      <description>The LVCVA forecast about 345,000 visitors for last year's celebration over 2 days. That is last year's figure. No 2026 forecast found. Expect road closures on and near the Strip, delayed ambulance transport, more intoxication and cold night exposure calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">nye-las-vegas-2026-12-31</guid>
+      <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

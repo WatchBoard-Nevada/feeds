@@ -5,28 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 27 Oct 2026 14:00:00 +0000</lastBuildDate>
-    <item>
-      <title>[Rural] Hauntober, Virginia City (Storey County), Oct 1-31, 2026 (Attendance figures unable to confirm)</title>
-      <link>https://visitvirginiacitynv.com/hauntober</link>
-      <description>No attendance figure found. The month-long event runs through Halloween weekend in a town of 787 residents (2020 Census), so a 500-person crowd would pass the 25 percent rule. Expect crowded C Street, steep and uneven walking surfaces, saloon crowds with intoxication-related calls, and slower ambulance access. (Attendance figures unable to confirm)</description>
-      <guid isPermaLink="false">hauntober-virginia-city-2026-10-01</guid>
-      <pubDate>Mon, 12 Oct 2026 14:33:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Rural] Beatty Days, Beatty (Nye County), Oct 30-Nov 1, 2026 (Confidence: Moderate)</title>
-      <link>https://pvtimes.com/tonopah/beatty-days-filled-with-history-and-high-jinks-157681/</link>
-      <description>The Chamber of Commerce estimated about 600 people over 3 days at last year's event, per the Pahrump Valley Times. No 2026 figure yet. Beatty has 880 residents (2020 Census), so 600 people is about 68 percent of the town and meets the 25 percent rule. Expect strain on the town's clinic and ambulance coverage, and crowded roads and restaurants. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">beatty-days-2026-10-30</guid>
-      <pubDate>Mon, 12 Oct 2026 14:33:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Rural] Nevada Day Parade, Carson City (Carson City), Oct 31, 2026 (Attendance figures unable to confirm)</title>
-      <link>https://www.carsonnow.org/08/31/2026/nevada-day-parade-entries-artist-vendors-and-volunteers-needed-spots-filling-fast</link>
-      <description>No 2026 attendance figure found. The organizer says the parade draws tens of thousands of spectators each year, but gives no count. Carson City has 58,639 residents (2020 Census). A large crowd in a small city can strain the local ED and EMS. Expect crowded downtown streets and slower ambulance access. (Attendance figures unable to confirm)</description>
-      <guid isPermaLink="false">nevada-day-parade-2026-10-31</guid>
-      <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 03 Nov 2026 14:00:00 +0000</lastBuildDate>
     <item>
       <title>[Clark] SEMA Show, Las Vegas (Clark County), Nov 3-6, 2026 (Confidence: Moderate)</title>
       <link>https://www.semashow.com/why-exhibit</link>
@@ -63,13 +42,6 @@
       <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Rural] Pahrump Social Pow Wow, Pahrump (Nye County), Nov 20-22, 2026 (Confidence: Moderate)</title>
-      <link>https://pvtimes.com/community/social-powwow-attracts-2000-for-three-day/</link>
-      <description>The Pahrump Valley Times reported about 2,000 people over 3 days at an earlier edition. The year was not stated. No 2026 figure yet, and this is borderline for the Rural threshold. The event is free at Petrack Park. Expect more routine traveler medical calls, cold evening exposure, and busier ambulance and clinic demand in Pahrump. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">pahrump-social-pow-wow-2026-11-20</guid>
-      <pubDate>Mon, 12 Oct 2026 14:33:21 +0000</pubDate>
-    </item>
-    <item>
       <title>[Clark] Neon City Festival, Las Vegas (Clark County), Nov 20-22, 2026 (Attendance figures unable to confirm)</title>
       <link>https://www.fox5vegas.com/2026/10/06/neon-city-festival-announces-expanded-2026-lineup/</link>
       <description>No attendance figure found. The free, all-ages music festival spans about five downtown blocks and overlaps Grand Prix weekend. Expect crowded Fremont Street, more intoxication and cold night exposure calls, delayed ambulance access, and rideshare and taxi shortages. (Attendance figures unable to confirm)</description>
@@ -89,6 +61,13 @@
       <description>Third-party reports put last year's (2025) show at more than 60,000 in-person attendees over 5 days. AWS's own security blog cited more than 54,000 for 2024. AWS has not published a 2026 figure or a 2025 count. Expect more routine traveler medical calls, busier EDs, rideshare and taxi shortages, and crowded restaurants near the Strip. (Confidence: Moderate)</description>
       <guid isPermaLink="false">aws-reinvent-2026-11-30</guid>
       <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Rural] Christmas on the Comstock, Virginia City (Storey County), Dec 1-31, 2026 (Attendance figures unable to confirm)</title>
+      <link>https://visitvirginiacitynv.com/</link>
+      <description>No attendance figure found. The month-long holiday event includes a tree lighting, parade of lights, fireworks and train rides in a town of 787 residents (2020 Census). A 500-person crowd would pass the 25 percent rule. Expect crowded C Street, steep and uneven walking surfaces, cold exposure, saloon crowds with intoxication-related calls, and slower ambulance access. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">christmas-on-the-comstock-2026-12-01</guid>
+      <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Clark] National Finals Rodeo, Las Vegas (Clark County), Dec 3-12, 2026 (Confidence: Moderate)</title>
@@ -124,6 +103,27 @@
       <description>Venue capacity is about 65,000 for 1 day. NFL games use about 62,500 fixed seats, per Las Vegas Stadium Authority documents reported by the Review-Journal. This is venue capacity, not a game count. Expect more routine traveler medical calls, busier EDs near the stadium, cold evening exposure, and rideshare and taxi shortages after the game. Restaurants will be crowded. (Confidence: Moderate)</description>
       <guid isPermaLink="false">raiders-broncos-2026-12-20</guid>
       <pubDate>Tue, 27 Oct 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clark] Raiders vs. Titans at Allegiant Stadium, Las Vegas (Clark County), Dec 27, 2026 (Confidence: Moderate)</title>
+      <link>https://www.raiders.com/news/game-by-game-breakdown-raiders-2026-schedule-release-nfl-allegiant-stadium</link>
+      <description>Venue capacity is about 65,000 for 1 day. NFL games use about 62,500 fixed seats, per Las Vegas Stadium Authority documents reported by the Review-Journal. This is venue capacity, not a game count. Expect more routine traveler medical calls, busier EDs near the stadium, cold evening exposure, and rideshare and taxi shortages after the game. Restaurants will be crowded in holiday week. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">raiders-titans-2026-12-27</guid>
+      <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clark] Las Vegas Bowl, Las Vegas (Clark County), Dec 31, 2026 (Confidence: Moderate)</title>
+      <link>https://en.wikipedia.org/wiki/2025_Las_Vegas_Bowl</link>
+      <description>Last year's game drew 38,879 for 1 day, per a Wikipedia game page. No 2026 figure yet, and the teams are not set. The game kicks off at 12:45 pm on New Year's Eve at Allegiant Stadium, ahead of the Strip celebration. Expect more routine traveler medical calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">las-vegas-bowl-2026-12-31</guid>
+      <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clark] New Year's Eve on the Strip, Las Vegas (Clark County), Dec 31, 2026-Jan 1, 2027 (Confidence: Moderate)</title>
+      <link>https://www.reviewjournal.com/business/tourism/record-crowds-expected-in-las-vegas-for-americas-party-kickoff-3599683/</link>
+      <description>The LVCVA forecast about 345,000 visitors for last year's celebration over 2 days. That is last year's figure. No 2026 forecast found. Expect road closures on and near the Strip, delayed ambulance transport, more intoxication and cold night exposure calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">nye-las-vegas-2026-12-31</guid>
+      <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
