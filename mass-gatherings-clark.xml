@@ -5,14 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings-clark.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 03 Nov 2026 14:00:00 +0000</lastBuildDate>
-    <item>
-      <title>SEMA Show, Las Vegas (Clark County), Nov 3-6, 2026 (Confidence: Moderate)</title>
-      <link>https://www.semashow.com/why-exhibit</link>
-      <description>SEMA lists 153,000+ total attendees over 4 days, including 70,000+ buyers. Trade press reports the same figure as the 2026 expectation. The SEMA page does not date the figure. Expect more routine traveler medical calls, busier EDs, rideshare and taxi shortages, and crowded restaurants. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">sema-show-2026-11-03</guid>
-      <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 10 Nov 2026 14:00:00 +0000</lastBuildDate>
     <item>
       <title>Raiders vs. Seahawks at Allegiant Stadium, Las Vegas (Clark County), Nov 15, 2026 (Confidence: Moderate)</title>
       <link>https://www.raiders.com/news/game-by-game-breakdown-raiders-2026-schedule-release-nfl-allegiant-stadium</link>
@@ -96,6 +89,13 @@
       <description>The LVCVA forecast about 345,000 visitors for last year's celebration over 2 days. That is last year's figure. No 2026 forecast found. Expect road closures on and near the Strip, delayed ambulance transport, more intoxication and cold night exposure calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
       <guid isPermaLink="false">nye-las-vegas-2026-12-31</guid>
       <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CES 2027, Las Vegas (Clark County), Jan 6-9, 2027 (Confidence: Moderate)</title>
+      <link>https://www.beri.net/events/ces-2027</link>
+      <description>About 148,000 total attendees over 4 days, per an audited count for the 2026 show reported by Beri. That is last year's figure. The CTA program deck also lists 148K+ attendees. No 2027 figure yet. Expect more routine traveler medical calls, busier EDs, crowded restaurants, and rideshare and taxi shortages near the Convention Center and the Strip. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">ces-2027-01-06</guid>
+      <pubDate>Tue, 10 Nov 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
