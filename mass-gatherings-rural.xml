@@ -5,13 +5,48 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings-rural.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 10 Nov 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 17 Nov 2026 14:02:44 +0000</lastBuildDate>
+    <item>
+      <title>The Polar Express Train Ride (V&amp;T Railway), Carson City (Carson City), select dates Nov 19-Dec 23, 2026 (Confidence: Moderate)</title>
+      <link>https://thenevadaindependent.com/article/vt-polar-express-photos</link>
+      <description>More than 16,000 passengers in total over about 25 nights each season, on average, per the Nevada Independent. That is a multi-year average, not a 2026 count. The season began Nov 13. Riders leave from Eastgate Depot. Expect cold evening exposure for families with young children, crowded east Carson City roads, and more routine traveler medical calls. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">polar-express-carson-city-2026-11-13</guid>
+      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Santa's Reindeer Flyer (Nevada Northern Railway), Ely (White Pine County), select dates Nov 21-Dec 26, 2026 (Attendance figures unable to confirm)</title>
+      <link>https://nnry.com/</link>
+      <description>No ridership figure found. Holiday trains have sold out in past years. Ely has 3,924 residents (2020 Census), so a 981-person total passes the 25 percent rule. Expect more visitors with routine medical needs, cold exposure, and added demand on William Bee Ririe Hospital and local EMS. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">ely-reindeer-flyer-2026-11-21</guid>
+      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Christmas on the Comstock, Virginia City (Storey County), Dec 1-31, 2026 (Attendance figures unable to confirm)</title>
-      <link>https://visitvirginiacitynv.com/</link>
-      <description>No attendance figure found. The month-long holiday event includes a tree lighting, parade of lights, fireworks and train rides in a town of 787 residents (2020 Census). A 500-person crowd would pass the 25 percent rule. Expect crowded C Street, steep and uneven walking surfaces, cold exposure, saloon crowds with intoxication-related calls, and slower ambulance access. (Attendance figures unable to confirm)</description>
+      <link>https://visitvirginiacitynv.com/event/christmas-on-the-comstock/</link>
+      <description>No attendance figure found. Virginia City has 787 residents (2020 Census), so a 500-person crowd passes the 25 percent rule. Peak days are Dec 5 (saloon crawl, parade of lights, fireworks) and Dec 12 (parade of lights, drone show). Expect crowded C Street, steep and uneven walking surfaces, cold exposure, saloon crowds with intoxication-related calls, and slower ambulance access. (Attendance figures unable to confirm)</description>
       <guid isPermaLink="false">christmas-on-the-comstock-2026-12-01</guid>
       <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Silver and Snowflake Festival of Lights, Carson City (Carson City), Dec 4, 2026 (Confidence: Moderate)</title>
+      <link>https://www.carsonnow.org/?p=201148</link>
+      <description>More than 3,500 people for 1 evening, per Carson Now coverage of last year's event. No 2026 figure yet. The tree lighting runs 5:30 to 8:30 pm at the Capitol grounds. Expect cold exposure, falls, crowded downtown streets, and slower ambulance access near Carson Street. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">silver-snowflake-carson-city-2026-12-04</guid>
+      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Snowflake Festival and Parade of Lights, Elko (Elko County), Dec 12, 2026 (Attendance figures unable to confirm)</title>
+      <link>https://www.elkonevada.com/snowflake-festival</link>
+      <description>No attendance figure found. The downtown festival runs noon to 5 pm with a parade at 5:30 pm. Elko needs 2,000 to qualify. Expect cold exposure, falls on icy streets, and slower ambulance access downtown. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">elko-snowflake-festival-2026-12-12</guid>
+      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Year's Eve in Stateline, Stateline (Douglas County), Dec 31, 2026-Jan 1, 2027 (Attendance figures unable to confirm)</title>
+      <link>https://www.carsonnow.org/?p=203907</link>
+      <description>No current figure found. The sheriff called last year's casino corridor crowd average for recent years. Stateline has 595 residents (2020 Census), so a 500-person crowd passes the 25 percent rule. Expect intoxication, assaults, falls on ice, cold exposure, impaired driving, US 50 congestion, and slower ambulance access. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">stateline-nye-2026-12-31</guid>
+      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

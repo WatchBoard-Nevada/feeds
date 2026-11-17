@@ -5,20 +5,34 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings-washoe.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 10 Nov 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 17 Nov 2026 14:02:44 +0000</lastBuildDate>
     <item>
       <title>Nevada Wolf Pack vs. Hawaii at Mackay Stadium, Reno (Washoe County), Nov 21, 2026 (Confidence: Moderate)</title>
-      <link>https://en.wikipedia.org/wiki/2025_Nevada_Wolf_Pack_football_team</link>
-      <description>Last season's average home crowd was about 17,875 for 1 day (six 2025 home games, 107,248 total announced attendance, averaged from the Wikipedia game log). No 2026 figure yet. Expect more routine traveler medical calls, busier EDs near the university, crowded restaurants, and rideshare and taxi shortages after the game. (Confidence: Moderate)</description>
+      <link>https://en.wikipedia.org/wiki/2026_Nevada_Wolf_Pack_football_team</link>
+      <description>This season's average home crowd is about 18,849 for 1 day (five 2026 home games, 94,247 total announced attendance, averaged from the Wikipedia game log). Kickoff is 7:30 pm. It is the last home game. Expect more routine traveler medical calls, intoxication and cold night exposure calls, busier EDs near the university, crowded restaurants, and rideshare and taxi shortages after the game. (Confidence: Moderate)</description>
       <guid isPermaLink="false">nevada-hawaii-2026-11-21</guid>
       <pubDate>Mon, 12 Oct 2026 14:33:21 +0000</pubDate>
     </item>
     <item>
+      <title>Sparks Hometowne Christmas, Sparks (Washoe County), Dec 3-5, 2026 (Attendance figures unable to confirm)</title>
+      <link>https://www.sparksnv.gov/recreation/special_events/sparks_hometowne_christmas_parade.php</link>
+      <description>No confirmed attendance figure found. The city says thousands attend. Events include a holiday market Dec 3-5, a tree lighting Dec 4, and the 39th annual parade on Victorian Avenue Dec 5 at 1 pm. Expect road closures in Victorian Square, cold exposure, falls, and slower ambulance access near the route. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">sparks-hometowne-christmas-2026-12-03</guid>
+      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Reno Santa Crawl, Reno (Washoe County), Dec 12, 2026 (Confidence: Moderate)</title>
       <link>https://travelnevada.com/events/reno-santa-pub-crawl/</link>
-      <description>Alcohol-centered, half threshold applied. Travel Nevada promotes more than 20,000 holiday revelers for 1 evening (8 pm to midnight). This is a state tourism listing, not an organizer or police count. Older Reno Police projections ran near 15,000. Expect intoxication, falls, assaults and impaired driving calls, busier downtown EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
+      <description>Alcohol-centered, half threshold applied. The organizer says 15,000 to 20,000 Santas take part each year, for 1 evening (8 pm to 2 am, 35+ downtown stops). Travel Nevada promotes more than 20,000. Neither is a 2026 count. Expect intoxication, alcohol poisoning, falls, assaults and impaired driving calls, busier downtown EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
       <guid isPermaLink="false">reno-santa-crawl-2026-12-12</guid>
       <pubDate>Tue, 13 Oct 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Year's Eve in Downtown Reno, Reno (Washoe County), Dec 31, 2026-Jan 1, 2027 (Attendance figures unable to confirm)</title>
+      <link>https://www.visitrenotahoe.com/articles/new-years-eve-in-reno</link>
+      <description>No current attendance figure found. Midnight fireworks over Virginia Street and casino parties draw crowds downtown. Expect intoxication, assaults, falls and cold exposure calls, impaired driving, busier downtown EDs, and rideshare and taxi shortages after midnight. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">reno-nye-2026-12-31</guid>
+      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
