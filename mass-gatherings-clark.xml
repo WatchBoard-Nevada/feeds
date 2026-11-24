@@ -5,28 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings-clark.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 17 Nov 2026 14:02:44 +0000</lastBuildDate>
-    <item>
-      <title>RE+ Solar and Clean Energy Show, Las Vegas (Clark County), Nov 16-19, 2026 (Confidence: Moderate)</title>
-      <link>https://exhibitcitynews.com/las-vegas-events-tourism-new-shows-recap/</link>
-      <description>About 39,000 attendees in total over 4 days, per an Exhibit City News calendar. That figure is for last year's show. No 2026 figure found. Expect more routine traveler medical calls, busier EDs, and rideshare and taxi shortages near the Convention Center. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">re-plus-2026-11-16</guid>
-      <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Las Vegas Grand Prix (Formula 1), Las Vegas (Clark County), Nov 19-21, 2026 (Confidence: Moderate)</title>
-      <link>https://www.fox5vegas.com/2025/12/10/las-vegas-grand-prix-draws-record-crowds-celebrity-attendance-third-year</link>
-      <description>Organizers said last year's race drew more than 300,000 fans in total over 3 days. No 2026 figure yet. Police counted far fewer in 2024, so treat the total as an organizer claim. Expect road closures near the Strip, delayed ambulance transport, more intoxication and cold night exposure calls, and rideshare and taxi shortages. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">las-vegas-grand-prix-2026-11-19</guid>
-      <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Neon City Festival, Las Vegas (Clark County), Nov 20-22, 2026 (Confidence: Moderate)</title>
-      <link>https://neon.reviewjournal.com/kats/fixing-the-f1-void-neon-city-festival-draws-180k-to-downtown-las-vegas-3219822/amp</link>
-      <description>About 180,000 visitors in total over 3 days, about 60,000 a day, per the Review-Journal. That is the 2024 debut figure and counts visitors downtown, not a gated headcount. No 2025 or 2026 figure found. The free festival overlaps Grand Prix weekend. Expect crowded Fremont Street, more intoxication and cold night exposure calls, delayed ambulance access, and rideshare and taxi shortages. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">neon-city-festival-2026-11-20</guid>
-      <pubDate>Tue, 27 Oct 2026 14:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 24 Nov 2026 13:54:50 +0000</lastBuildDate>
     <item>
       <title>AWS re:Invent, Las Vegas (Clark County), Nov 30-Dec 4, 2026 (Confidence: Moderate)</title>
       <link>https://aws.amazon.com/blogs/security/category/events/reinvent/</link>
@@ -35,18 +14,18 @@
       <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
     </item>
     <item>
-      <title>National Finals Rodeo, Las Vegas (Clark County), Dec 3-12, 2026 (Confidence: Moderate)</title>
-      <link>https://www.8newsnow.com/news/local-news/wrangler-nfr-sets-new-attendance-record-in-las-vegas/amp/</link>
-      <description>Last year's official total was 175,846 over 10 performances, about 17,584 per night. No 2026 figure yet. Expect nightly crowds at the Thomas &amp; Mack Center, more traveler medical calls and intoxication, busier EDs, and rideshare and taxi shortages near UNLV and the Strip. Cowboy Christmas runs the same 10 days at the Convention Center. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">nfr-2026-12-03</guid>
-      <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Cowboy Christmas, Las Vegas (Clark County), Dec 3-12, 2026 (Confidence: Moderate)</title>
       <link>https://aws.nfrexperience.com/news/read/553</link>
       <description>Last year's official total was 347,571 over 10 days at the Convention Center South Halls, per NFR organizers. That count includes a hunting and outdoor expo held alongside. No 2026 figure yet. Admission is free. It runs during the National Finals Rodeo. Expect more routine traveler medical calls, falls and fatigue in large halls, busier EDs, and rideshare and taxi shortages near the Convention Center. (Confidence: Moderate)</description>
       <guid isPermaLink="false">cowboy-christmas-2026-12-03</guid>
       <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>National Finals Rodeo, Las Vegas (Clark County), Dec 3-12, 2026 (Confidence: Moderate)</title>
+      <link>https://www.8newsnow.com/news/local-news/wrangler-nfr-sets-new-attendance-record-in-las-vegas/amp/</link>
+      <description>Last year's official total was 175,846 over 10 performances, about 17,584 per night. No 2026 figure yet. Expect nightly crowds at the Thomas &amp; Mack Center, more traveler medical calls and intoxication, busier EDs, and rideshare and taxi shortages near UNLV and the Strip. Cowboy Christmas runs the same 10 days at the Convention Center. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">nfr-2026-12-03</guid>
+      <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
     </item>
     <item>
       <title>Jason Aldean and Luke Bryan Double Down Tour at Allegiant Stadium, Las Vegas (Clark County), Dec 11, 2026 (Attendance figures unable to confirm)</title>
@@ -96,6 +75,20 @@
       <description>About 148,392 total attendees over 4 days, per the audited count for the 2026 show from the organizer. That is last year's figure. No 2027 figure yet. Expect more routine traveler medical calls, busier EDs, crowded restaurants, and rideshare and taxi shortages near the Convention Center and the Strip. (Confidence: Moderate)</description>
       <guid isPermaLink="false">ces-2027-01-06</guid>
       <pubDate>Tue, 10 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SHOT Show 2027, Las Vegas (Clark County), Jan 19-22, 2027 (Confidence: Moderate)</title>
+      <link>https://shotshow.org/48th-shot-show-closes-with-big-crowds-big-deals-big-innovation/</link>
+      <description>More than 53,000 industry professionals in total over 4 days, per the organizer's closing release for the 2026 show. That is last year's figure. No 2027 figure yet. The show uses the Venetian Expo and Caesars Forum. It overlaps World of Concrete, so about 100,000 trade visitors arrive the same week. Expect more routine traveler medical calls, busier EDs, crowded restaurants, and rideshare and taxi shortages on the central Strip. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">shot-show-2027-01-19</guid>
+      <pubDate>Tue, 24 Nov 2026 13:54:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>World of Concrete 2027, Las Vegas (Clark County), Jan 19-21, 2027 (Confidence: Moderate)</title>
+      <link>https://www.worldofconcrete.com/press/press-releases/woc-2026-unites-global-construction-leaders-to-shape-the-future-of-concrete-masonry/</link>
+      <description>More than 47,400 registered professionals in total over 3 exhibit days, per the organizer's release for the 2026 show. That is last year's figure. No 2027 figure yet. Education sessions start Jan 18. It runs the same week as SHOT Show. Expect more routine traveler medical calls, busier EDs, crowded restaurants, and rideshare and taxi shortages near the Convention Center. Outdoor demo lots add cold exposure. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">world-of-concrete-2027-01-19</guid>
+      <pubDate>Tue, 24 Nov 2026 13:54:50 +0000</pubDate>
     </item>
   </channel>
 </rss>
