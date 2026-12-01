@@ -5,7 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings-clark.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 24 Nov 2026 13:54:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:54:19 +0000</lastBuildDate>
     <item>
       <title>AWS re:Invent, Las Vegas (Clark County), Nov 30-Dec 4, 2026 (Confidence: Moderate)</title>
       <link>https://aws.amazon.com/blogs/security/category/events/reinvent/</link>
@@ -58,7 +58,7 @@
     <item>
       <title>Las Vegas Bowl, Las Vegas (Clark County), Dec 31, 2026 (Confidence: Moderate)</title>
       <link>https://lvbowl.com/history/</link>
-      <description>Last year's official crowd was 38,879 for 1 day, per the Las Vegas Bowl. No 2026 figure yet, and the teams are not set. The game kicks off at 12:45 pm on New Year's Eve at Allegiant Stadium, ahead of the Strip celebration. Expect more routine traveler medical calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
+      <description>Last year's official crowd was 38,879 for 1 day, per the Las Vegas Bowl. No 2026 figure yet. Teams are picked on Dec 6: an SEC team against a Big Ten, Big 12, ACC, Oregon State or Washington State opponent. Kickoff is 12:45 pm on New Year's Eve at Allegiant Stadium, ahead of the Strip celebration. Expect more routine traveler medical calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
       <guid isPermaLink="false">las-vegas-bowl-2026-12-31</guid>
       <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
     </item>
@@ -89,6 +89,20 @@
       <description>More than 47,400 registered professionals in total over 3 exhibit days, per the organizer's release for the 2026 show. That is last year's figure. No 2027 figure yet. Education sessions start Jan 18. It runs the same week as SHOT Show. Expect more routine traveler medical calls, busier EDs, crowded restaurants, and rideshare and taxi shortages near the Convention Center. Outdoor demo lots add cold exposure. (Confidence: Moderate)</description>
       <guid isPermaLink="false">world-of-concrete-2027-01-19</guid>
       <pubDate>Tue, 24 Nov 2026 13:54:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>College Football Playoff National Championship and fan events, Las Vegas (Clark County), Jan 22-25, 2027 (Confidence: Moderate)</title>
+      <link>https://www.ktnv.com/sports/las-vegas-gears-up-to-host-college-football-playoff-what-to-know-about-events-traffic-plans</link>
+      <description>Organizers expect about 65,000 at the title game at Allegiant Stadium on Jan 25 and about 30,000 at CFP Fan Central at the Convention Center West Hall Jan 22-24, per KTNV. That is about 95,000 visits over 4 days. A free music festival at Grand Prix Plaza runs Jan 23-24, a 5K and 10K runs on the Strip Jan 24, and a 35,000-person tailgate opens at 10 am on game day. Expect more routine traveler medical calls, intoxication calls, busier EDs, road closures near the stadium, and rideshare and taxi shortages. It follows SHOT Show and World of Concrete week. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">cfp-national-championship-2027-01-22</guid>
+      <pubDate>Tue, 01 Dec 2026 13:54:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Winter Las Vegas Market, Las Vegas (Clark County), Jan 24-28, 2027 (Attendance figures unable to confirm)</title>
+      <link>https://www.lasvegasmarket.com/</link>
+      <description>No official attendance figure found. The organizer reports growth but no headcount. The furniture, home and gift trade market fills World Market Center downtown for 5 days. It overlaps the College Football Playoff title game on Jan 25. Expect more routine traveler medical calls, busier downtown EDs, crowded restaurants, and rideshare and taxi shortages. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">las-vegas-market-winter-2027-01-24</guid>
+      <pubDate>Tue, 01 Dec 2026 13:54:19 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings-rural.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 24 Nov 2026 13:54:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:54:19 +0000</lastBuildDate>
     <item>
       <title>The Polar Express Train Ride (V&amp;T Railway), Carson City (Carson City), select dates Nov 19-Dec 23, 2026 (Confidence: Moderate)</title>
       <link>https://thenevadaindependent.com/article/vt-polar-express-photos</link>
@@ -47,6 +47,13 @@
       <description>No current figure found. The sheriff called last year's casino corridor crowd average for recent years. Stateline has 595 residents (2020 Census), so a 500-person crowd passes the 25 percent rule. Expect intoxication, assaults, falls on ice, cold exposure, impaired driving, US 50 congestion, and slower ambulance access. (Attendance figures unable to confirm)</description>
       <guid isPermaLink="false">stateline-nye-2026-12-31</guid>
       <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>National Cowboy Poetry Gathering, Elko (Elko County), Jan 25-30, 2027 (Confidence: Moderate)</title>
+      <link>https://www.kunr.org/post/national-gathering-rural-nevada-how-does-elko-do-it</link>
+      <description>About 5,000 people in total over 6 days, per KUNR coverage of the 2017 Gathering. That is an older figure. No recent count found. Travel Nevada says thousands attend each year. Elko needs 2,000 to qualify. Expect more routine traveler medical calls, cold exposure and falls on ice, and added demand on Northeastern Nevada Regional Hospital and Elko EMS. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">cowboy-poetry-gathering-elko-2027-01-25</guid>
+      <pubDate>Tue, 01 Dec 2026 13:54:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
