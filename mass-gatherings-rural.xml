@@ -5,7 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings-rural.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:54:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:53:00 +0000</lastBuildDate>
     <item>
       <title>The Polar Express Train Ride (V&amp;T Railway), Carson City (Carson City), select dates Nov 19-Dec 23, 2026 (Confidence: Moderate)</title>
       <link>https://thenevadaindependent.com/article/vt-polar-express-photos</link>
@@ -28,13 +28,6 @@
       <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Silver and Snowflake Festival of Lights, Carson City (Carson City), Dec 4, 2026 (Confidence: Moderate)</title>
-      <link>https://www.carsonnow.org/?p=201148</link>
-      <description>More than 3,500 people for 1 evening, per Carson Now coverage of last year's event. No 2026 figure yet. The tree lighting runs 5:30 to 8:30 pm at the Capitol grounds. Expect cold exposure, falls, crowded downtown streets, and slower ambulance access near Carson Street. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">silver-snowflake-carson-city-2026-12-04</guid>
-      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Snowflake Festival and Parade of Lights, Elko (Elko County), Dec 12, 2026 (Attendance figures unable to confirm)</title>
       <link>https://www.elkonevada.com/snowflake-festival</link>
       <description>No attendance figure found. The downtown festival runs noon to 5 pm with a parade at 5:30 pm. Elko needs 2,000 to qualify. Expect cold exposure, falls on icy streets, and slower ambulance access downtown. (Attendance figures unable to confirm)</description>
@@ -49,9 +42,16 @@
       <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Fire and Ice Winter Festival, Ely (White Pine County), Jan 15-17, 2027 (Attendance figures unable to confirm)</title>
+      <link>https://travelnevada.com/events/fire-ice-winter-festival/</link>
+      <description>No attendance figure found. The festival runs the third weekend of January each year. 2027 dates are not yet posted. Events are in Ely and at Cave Lake State Park, with a fireworks train and ice sports. Ely has 3,924 residents (2020 Census), so a 981-person total passes the 25 percent rule. Expect cold exposure, falls on ice, and added demand on William Bee Ririe Hospital and local EMS. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">ely-fire-and-ice-2027-01-15</guid>
+      <pubDate>Tue, 08 Dec 2026 13:53:00 +0000</pubDate>
+    </item>
+    <item>
       <title>National Cowboy Poetry Gathering, Elko (Elko County), Jan 25-30, 2027 (Confidence: Moderate)</title>
       <link>https://www.kunr.org/post/national-gathering-rural-nevada-how-does-elko-do-it</link>
-      <description>About 5,000 people in total over 6 days, per KUNR coverage of the 2017 Gathering. That is an older figure. No recent count found. Travel Nevada says thousands attend each year. Elko needs 2,000 to qualify. Expect more routine traveler medical calls, cold exposure and falls on ice, and added demand on Northeastern Nevada Regional Hospital and Elko EMS. (Confidence: Moderate)</description>
+      <description>About 5,000 people in total over 6 days, per KUNR coverage of the 2017 Gathering. That is an older figure. No recent count found. Nevada Magazine confirms the 47th Gathering runs Jan 25-30, 2027. Elko needs 2,000 to qualify. Expect more routine traveler medical calls, cold exposure and falls on ice, and added demand on Northeastern Nevada Regional Hospital and Elko EMS. (Confidence: Moderate)</description>
       <guid isPermaLink="false">cowboy-poetry-gathering-elko-2027-01-25</guid>
       <pubDate>Tue, 01 Dec 2026 13:54:19 +0000</pubDate>
     </item>

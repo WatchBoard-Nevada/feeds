@@ -5,7 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:54:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:53:00 +0000</lastBuildDate>
     <item>
       <title>[Rural] The Polar Express Train Ride (V&amp;T Railway), Carson City (Carson City), select dates Nov 19-Dec 23, 2026 (Confidence: Moderate)</title>
       <link>https://thenevadaindependent.com/article/vt-polar-express-photos</link>
@@ -19,13 +19,6 @@
       <description>No ridership figure found. Holiday trains have sold out in past years. Ely has 3,924 residents (2020 Census), so a 981-person total passes the 25 percent rule. Expect more visitors with routine medical needs, cold exposure, and added demand on William Bee Ririe Hospital and local EMS. (Attendance figures unable to confirm)</description>
       <guid isPermaLink="false">ely-reindeer-flyer-2026-11-21</guid>
       <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Clark] AWS re:Invent, Las Vegas (Clark County), Nov 30-Dec 4, 2026 (Confidence: Moderate)</title>
-      <link>https://aws.amazon.com/blogs/security/category/events/reinvent/</link>
-      <description>Third-party reports put last year's (2025) show at more than 60,000 in-person attendees over 5 days. AWS's own security blog cited more than 54,000 for 2024. AWS has not published a 2026 figure or a 2025 count. Expect more routine traveler medical calls, busier EDs, rideshare and taxi shortages, and crowded restaurants near the Strip. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">aws-reinvent-2026-11-30</guid>
-      <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
     </item>
     <item>
       <title>[Rural] Christmas on the Comstock, Virginia City (Storey County), Dec 1-31, 2026 (Attendance figures unable to confirm)</title>
@@ -47,20 +40,6 @@
       <description>Last year's official total was 175,846 over 10 performances, about 17,584 per night. No 2026 figure yet. Expect nightly crowds at the Thomas &amp; Mack Center, more traveler medical calls and intoxication, busier EDs, and rideshare and taxi shortages near UNLV and the Strip. Cowboy Christmas runs the same 10 days at the Convention Center. (Confidence: Moderate)</description>
       <guid isPermaLink="false">nfr-2026-12-03</guid>
       <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Washoe] Sparks Hometowne Christmas, Sparks (Washoe County), Dec 3-5, 2026 (Attendance figures unable to confirm)</title>
-      <link>https://www.sparksnv.gov/recreation/special_events/sparks_hometowne_christmas_parade.php</link>
-      <description>No confirmed attendance figure found. The city says thousands attend. Events include a holiday market Dec 3-5, a tree lighting Dec 4, and the 39th annual parade on Victorian Avenue Dec 5 at 1 pm. Expect road closures in Victorian Square, cold exposure, falls, and slower ambulance access near the route. (Attendance figures unable to confirm)</description>
-      <guid isPermaLink="false">sparks-hometowne-christmas-2026-12-03</guid>
-      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Rural] Silver and Snowflake Festival of Lights, Carson City (Carson City), Dec 4, 2026 (Confidence: Moderate)</title>
-      <link>https://www.carsonnow.org/?p=201148</link>
-      <description>More than 3,500 people for 1 evening, per Carson Now coverage of last year's event. No 2026 figure yet. The tree lighting runs 5:30 to 8:30 pm at the Capitol grounds. Expect cold exposure, falls, crowded downtown streets, and slower ambulance access near Carson Street. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">silver-snowflake-carson-city-2026-12-04</guid>
-      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Clark] Jason Aldean and Luke Bryan Double Down Tour at Allegiant Stadium, Las Vegas (Clark County), Dec 11, 2026 (Attendance figures unable to confirm)</title>
@@ -106,8 +85,8 @@
     </item>
     <item>
       <title>[Clark] Las Vegas Bowl, Las Vegas (Clark County), Dec 31, 2026 (Confidence: Moderate)</title>
-      <link>https://lvbowl.com/history/</link>
-      <description>Last year's official crowd was 38,879 for 1 day, per the Las Vegas Bowl. No 2026 figure yet. Teams are picked on Dec 6: an SEC team against a Big Ten, Big 12, ACC, Oregon State or Washington State opponent. Kickoff is 12:45 pm on New Year's Eve at Allegiant Stadium, ahead of the Strip celebration. Expect more routine traveler medical calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
+      <link>https://www.ktnv.com/sports/no-12-usc-and-no-21-ole-miss-to-meet-in-las-vegas-bowl-on-new-years-eve</link>
+      <description>Last year's official crowd was 38,879 for 1 day, per the Las Vegas Bowl. No 2026 figure yet. No. 12 USC meets No. 21 Ole Miss, per KTNV. Both schools draw large traveling fan bases. Kickoff is 12:45 pm on New Year's Eve at Allegiant Stadium, ahead of the Strip celebration. Expect more routine traveler medical calls, intoxication calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
       <guid isPermaLink="false">las-vegas-bowl-2026-12-31</guid>
       <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
     </item>
@@ -119,17 +98,17 @@
       <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Washoe] New Year's Eve in Downtown Reno, Reno (Washoe County), Dec 31, 2026-Jan 1, 2027 (Attendance figures unable to confirm)</title>
-      <link>https://www.visitrenotahoe.com/articles/new-years-eve-in-reno</link>
-      <description>No current attendance figure found. Midnight fireworks over Virginia Street and casino parties draw crowds downtown. Expect intoxication, assaults, falls and cold exposure calls, impaired driving, busier downtown EDs, and rideshare and taxi shortages after midnight. (Attendance figures unable to confirm)</description>
-      <guid isPermaLink="false">reno-nye-2026-12-31</guid>
-      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[Rural] New Year's Eve in Stateline, Stateline (Douglas County), Dec 31, 2026-Jan 1, 2027 (Attendance figures unable to confirm)</title>
       <link>https://www.carsonnow.org/?p=203907</link>
       <description>No current figure found. The sheriff called last year's casino corridor crowd average for recent years. Stateline has 595 residents (2020 Census), so a 500-person crowd passes the 25 percent rule. Expect intoxication, assaults, falls on ice, cold exposure, impaired driving, US 50 congestion, and slower ambulance access. (Attendance figures unable to confirm)</description>
       <guid isPermaLink="false">stateline-nye-2026-12-31</guid>
+      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Washoe] New Year's Eve in Downtown Reno, Reno (Washoe County), Dec 31, 2026-Jan 1, 2027 (Attendance figures unable to confirm)</title>
+      <link>https://www.visitrenotahoe.com/articles/new-years-eve-in-reno</link>
+      <description>No current attendance figure found. Midnight fireworks over Virginia Street and casino parties draw crowds downtown. Expect intoxication, assaults, falls and cold exposure calls, impaired driving, busier downtown EDs, and rideshare and taxi shortages after midnight. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">reno-nye-2026-12-31</guid>
       <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
@@ -138,6 +117,20 @@
       <description>About 148,392 total attendees over 4 days, per the audited count for the 2026 show from the organizer. That is last year's figure. No 2027 figure yet. Expect more routine traveler medical calls, busier EDs, crowded restaurants, and rideshare and taxi shortages near the Convention Center and the Strip. (Confidence: Moderate)</description>
       <guid isPermaLink="false">ces-2027-01-06</guid>
       <pubDate>Tue, 10 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Washoe] Reno Outdoor and Adventure Expo, Reno (Washoe County), Jan 14-17, 2027 (Attendance figures unable to confirm)</title>
+      <link>https://www.eventbrite.com/e/1989927530812</link>
+      <description>No attendance figure found. The 60th annual show fills the Reno-Sparks Convention Center for 4 days with the Reno RV Show, Off-Road and Motorsports Expo, and Overland Expo. The organizer calls it Northern Nevada's largest event of its kind. Expect more routine visitor medical calls, falls in large halls, and crowded roads and restaurants near the convention center. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">reno-outdoor-adventure-expo-2027-01-14</guid>
+      <pubDate>Tue, 08 Dec 2026 13:53:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Rural] Fire and Ice Winter Festival, Ely (White Pine County), Jan 15-17, 2027 (Attendance figures unable to confirm)</title>
+      <link>https://travelnevada.com/events/fire-ice-winter-festival/</link>
+      <description>No attendance figure found. The festival runs the third weekend of January each year. 2027 dates are not yet posted. Events are in Ely and at Cave Lake State Park, with a fireworks train and ice sports. Ely has 3,924 residents (2020 Census), so a 981-person total passes the 25 percent rule. Expect cold exposure, falls on ice, and added demand on William Bee Ririe Hospital and local EMS. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">ely-fire-and-ice-2027-01-15</guid>
+      <pubDate>Tue, 08 Dec 2026 13:53:00 +0000</pubDate>
     </item>
     <item>
       <title>[Clark] SHOT Show 2027, Las Vegas (Clark County), Jan 19-22, 2027 (Confidence: Moderate)</title>
@@ -170,9 +163,16 @@
     <item>
       <title>[Rural] National Cowboy Poetry Gathering, Elko (Elko County), Jan 25-30, 2027 (Confidence: Moderate)</title>
       <link>https://www.kunr.org/post/national-gathering-rural-nevada-how-does-elko-do-it</link>
-      <description>About 5,000 people in total over 6 days, per KUNR coverage of the 2017 Gathering. That is an older figure. No recent count found. Travel Nevada says thousands attend each year. Elko needs 2,000 to qualify. Expect more routine traveler medical calls, cold exposure and falls on ice, and added demand on Northeastern Nevada Regional Hospital and Elko EMS. (Confidence: Moderate)</description>
+      <description>About 5,000 people in total over 6 days, per KUNR coverage of the 2017 Gathering. That is an older figure. No recent count found. Nevada Magazine confirms the 47th Gathering runs Jan 25-30, 2027. Elko needs 2,000 to qualify. Expect more routine traveler medical calls, cold exposure and falls on ice, and added demand on Northeastern Nevada Regional Hospital and Elko EMS. (Confidence: Moderate)</description>
       <guid isPermaLink="false">cowboy-poetry-gathering-elko-2027-01-25</guid>
       <pubDate>Tue, 01 Dec 2026 13:54:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Clark] Design and Construction Week (IBS and KBIS), Las Vegas (Clark County), Feb 2-4, 2027 (Confidence: Moderate)</title>
+      <link>https://www.nahb.org/news-and-economics/press-releases/2026/02/ibs-spotlights-innovation-demand-for-home-building</link>
+      <description>Close to 117,000 registrants in total over 3 days, per NAHB's release for the 2026 show in Orlando. That is last year's figure. No 2027 figure yet. The International Builders' Show and Kitchen and Bath Industry Show return to the Las Vegas Convention Center and will now stay in Las Vegas each year. Expect more routine traveler medical calls, busier EDs, crowded restaurants, and rideshare and taxi shortages near the Convention Center. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">design-construction-week-2027-02-02</guid>
+      <pubDate>Tue, 08 Dec 2026 13:53:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,14 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings-washoe.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:54:19 +0000</lastBuildDate>
-    <item>
-      <title>Sparks Hometowne Christmas, Sparks (Washoe County), Dec 3-5, 2026 (Attendance figures unable to confirm)</title>
-      <link>https://www.sparksnv.gov/recreation/special_events/sparks_hometowne_christmas_parade.php</link>
-      <description>No confirmed attendance figure found. The city says thousands attend. Events include a holiday market Dec 3-5, a tree lighting Dec 4, and the 39th annual parade on Victorian Avenue Dec 5 at 1 pm. Expect road closures in Victorian Square, cold exposure, falls, and slower ambulance access near the route. (Attendance figures unable to confirm)</description>
-      <guid isPermaLink="false">sparks-hometowne-christmas-2026-12-03</guid>
-      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 13:53:00 +0000</lastBuildDate>
     <item>
       <title>Reno Santa Crawl, Reno (Washoe County), Dec 12, 2026 (Confidence: Moderate)</title>
       <link>https://travelnevada.com/events/reno-santa-pub-crawl/</link>
@@ -26,6 +19,13 @@
       <description>No current attendance figure found. Midnight fireworks over Virginia Street and casino parties draw crowds downtown. Expect intoxication, assaults, falls and cold exposure calls, impaired driving, busier downtown EDs, and rideshare and taxi shortages after midnight. (Attendance figures unable to confirm)</description>
       <guid isPermaLink="false">reno-nye-2026-12-31</guid>
       <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reno Outdoor and Adventure Expo, Reno (Washoe County), Jan 14-17, 2027 (Attendance figures unable to confirm)</title>
+      <link>https://www.eventbrite.com/e/1989927530812</link>
+      <description>No attendance figure found. The 60th annual show fills the Reno-Sparks Convention Center for 4 days with the Reno RV Show, Off-Road and Motorsports Expo, and Overland Expo. The organizer calls it Northern Nevada's largest event of its kind. Expect more routine visitor medical calls, falls in large halls, and crowded roads and restaurants near the convention center. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">reno-outdoor-adventure-expo-2027-01-14</guid>
+      <pubDate>Tue, 08 Dec 2026 13:53:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,14 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings-clark.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:54:19 +0000</lastBuildDate>
-    <item>
-      <title>AWS re:Invent, Las Vegas (Clark County), Nov 30-Dec 4, 2026 (Confidence: Moderate)</title>
-      <link>https://aws.amazon.com/blogs/security/category/events/reinvent/</link>
-      <description>Third-party reports put last year's (2025) show at more than 60,000 in-person attendees over 5 days. AWS's own security blog cited more than 54,000 for 2024. AWS has not published a 2026 figure or a 2025 count. Expect more routine traveler medical calls, busier EDs, rideshare and taxi shortages, and crowded restaurants near the Strip. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">aws-reinvent-2026-11-30</guid>
-      <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 13:53:00 +0000</lastBuildDate>
     <item>
       <title>Cowboy Christmas, Las Vegas (Clark County), Dec 3-12, 2026 (Confidence: Moderate)</title>
       <link>https://aws.nfrexperience.com/news/read/553</link>
@@ -57,8 +50,8 @@
     </item>
     <item>
       <title>Las Vegas Bowl, Las Vegas (Clark County), Dec 31, 2026 (Confidence: Moderate)</title>
-      <link>https://lvbowl.com/history/</link>
-      <description>Last year's official crowd was 38,879 for 1 day, per the Las Vegas Bowl. No 2026 figure yet. Teams are picked on Dec 6: an SEC team against a Big Ten, Big 12, ACC, Oregon State or Washington State opponent. Kickoff is 12:45 pm on New Year's Eve at Allegiant Stadium, ahead of the Strip celebration. Expect more routine traveler medical calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
+      <link>https://www.ktnv.com/sports/no-12-usc-and-no-21-ole-miss-to-meet-in-las-vegas-bowl-on-new-years-eve</link>
+      <description>Last year's official crowd was 38,879 for 1 day, per the Las Vegas Bowl. No 2026 figure yet. No. 12 USC meets No. 21 Ole Miss, per KTNV. Both schools draw large traveling fan bases. Kickoff is 12:45 pm on New Year's Eve at Allegiant Stadium, ahead of the Strip celebration. Expect more routine traveler medical calls, intoxication calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
       <guid isPermaLink="false">las-vegas-bowl-2026-12-31</guid>
       <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
     </item>
@@ -103,6 +96,13 @@
       <description>No official attendance figure found. The organizer reports growth but no headcount. The furniture, home and gift trade market fills World Market Center downtown for 5 days. It overlaps the College Football Playoff title game on Jan 25. Expect more routine traveler medical calls, busier downtown EDs, crowded restaurants, and rideshare and taxi shortages. (Attendance figures unable to confirm)</description>
       <guid isPermaLink="false">las-vegas-market-winter-2027-01-24</guid>
       <pubDate>Tue, 01 Dec 2026 13:54:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Design and Construction Week (IBS and KBIS), Las Vegas (Clark County), Feb 2-4, 2027 (Confidence: Moderate)</title>
+      <link>https://www.nahb.org/news-and-economics/press-releases/2026/02/ibs-spotlights-innovation-demand-for-home-building</link>
+      <description>Close to 117,000 registrants in total over 3 days, per NAHB's release for the 2026 show in Orlando. That is last year's figure. No 2027 figure yet. The International Builders' Show and Kitchen and Bath Industry Show return to the Las Vegas Convention Center and will now stay in Las Vegas each year. Expect more routine traveler medical calls, busier EDs, crowded restaurants, and rideshare and taxi shortages near the Convention Center. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">design-construction-week-2027-02-02</guid>
+      <pubDate>Tue, 08 Dec 2026 13:53:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
