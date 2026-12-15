@@ -5,7 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings-rural.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:53:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:55:00 +0000</lastBuildDate>
     <item>
       <title>The Polar Express Train Ride (V&amp;T Railway), Carson City (Carson City), select dates Nov 19-Dec 23, 2026 (Confidence: Moderate)</title>
       <link>https://thenevadaindependent.com/article/vt-polar-express-photos</link>
@@ -23,16 +23,9 @@
     <item>
       <title>Christmas on the Comstock, Virginia City (Storey County), Dec 1-31, 2026 (Attendance figures unable to confirm)</title>
       <link>https://visitvirginiacitynv.com/event/christmas-on-the-comstock/</link>
-      <description>No attendance figure found. Virginia City has 787 residents (2020 Census), so a 500-person crowd passes the 25 percent rule. Peak days are Dec 5 (saloon crawl, parade of lights, fireworks) and Dec 12 (parade of lights, drone show). Expect crowded C Street, steep and uneven walking surfaces, cold exposure, saloon crowds with intoxication-related calls, and slower ambulance access. (Attendance figures unable to confirm)</description>
+      <description>No attendance figure found. Virginia City has 787 residents (2020 Census), so a 500-person crowd passes the 25 percent rule. The Dec 5 and Dec 12 peak days have passed. Weekend holiday crowds continue through Dec 31. Expect crowded C Street, steep and uneven walking surfaces, cold exposure, saloon crowds with intoxication-related calls, and slower ambulance access. (Attendance figures unable to confirm)</description>
       <guid isPermaLink="false">christmas-on-the-comstock-2026-12-01</guid>
       <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Snowflake Festival and Parade of Lights, Elko (Elko County), Dec 12, 2026 (Attendance figures unable to confirm)</title>
-      <link>https://www.elkonevada.com/snowflake-festival</link>
-      <description>No attendance figure found. The downtown festival runs noon to 5 pm with a parade at 5:30 pm. Elko needs 2,000 to qualify. Expect cold exposure, falls on icy streets, and slower ambulance access downtown. (Attendance figures unable to confirm)</description>
-      <guid isPermaLink="false">elko-snowflake-festival-2026-12-12</guid>
-      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
       <title>New Year's Eve in Stateline, Stateline (Douglas County), Dec 31, 2026-Jan 1, 2027 (Attendance figures unable to confirm)</title>
@@ -54,6 +47,13 @@
       <description>About 5,000 people in total over 6 days, per KUNR coverage of the 2017 Gathering. That is an older figure. No recent count found. Nevada Magazine confirms the 47th Gathering runs Jan 25-30, 2027. Elko needs 2,000 to qualify. Expect more routine traveler medical calls, cold exposure and falls on ice, and added demand on Northeastern Nevada Regional Hospital and Elko EMS. (Confidence: Moderate)</description>
       <guid isPermaLink="false">cowboy-poetry-gathering-elko-2027-01-25</guid>
       <pubDate>Tue, 01 Dec 2026 13:54:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pahrump Hot Air Rally in the Valley, Pahrump (Nye County), expected Feb 12-14, 2027 (Attendance figures unable to confirm)</title>
+      <link>https://travelnevada.com/event/pahrump-hot-air-rally-in-the-valley/</link>
+      <description>No attendance figure found. Organizers report strong turnout in 2026 but publish no count. 2027 dates are not posted. The rally has run on Valentine's weekend at Petrack Park, which points to Feb 12-14. Entry is free. Pahrump has 44,738 residents (2020 Census), so it needs 2,000 to qualify. Expect early morning cold exposure, more routine visitor medical calls, crowded roads near Petrack Park, and added demand on Pahrump EMS. The nearest full hospitals are in Las Vegas. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">pahrump-hot-air-rally-2027-02-12</guid>
+      <pubDate>Tue, 15 Dec 2026 13:55:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

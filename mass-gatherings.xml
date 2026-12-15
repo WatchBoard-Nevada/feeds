@@ -5,7 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:53:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:55:00 +0000</lastBuildDate>
     <item>
       <title>[Rural] The Polar Express Train Ride (V&amp;T Railway), Carson City (Carson City), select dates Nov 19-Dec 23, 2026 (Confidence: Moderate)</title>
       <link>https://thenevadaindependent.com/article/vt-polar-express-photos</link>
@@ -23,51 +23,9 @@
     <item>
       <title>[Rural] Christmas on the Comstock, Virginia City (Storey County), Dec 1-31, 2026 (Attendance figures unable to confirm)</title>
       <link>https://visitvirginiacitynv.com/event/christmas-on-the-comstock/</link>
-      <description>No attendance figure found. Virginia City has 787 residents (2020 Census), so a 500-person crowd passes the 25 percent rule. Peak days are Dec 5 (saloon crawl, parade of lights, fireworks) and Dec 12 (parade of lights, drone show). Expect crowded C Street, steep and uneven walking surfaces, cold exposure, saloon crowds with intoxication-related calls, and slower ambulance access. (Attendance figures unable to confirm)</description>
+      <description>No attendance figure found. Virginia City has 787 residents (2020 Census), so a 500-person crowd passes the 25 percent rule. The Dec 5 and Dec 12 peak days have passed. Weekend holiday crowds continue through Dec 31. Expect crowded C Street, steep and uneven walking surfaces, cold exposure, saloon crowds with intoxication-related calls, and slower ambulance access. (Attendance figures unable to confirm)</description>
       <guid isPermaLink="false">christmas-on-the-comstock-2026-12-01</guid>
       <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Clark] Cowboy Christmas, Las Vegas (Clark County), Dec 3-12, 2026 (Confidence: Moderate)</title>
-      <link>https://aws.nfrexperience.com/news/read/553</link>
-      <description>Last year's official total was 347,571 over 10 days at the Convention Center South Halls, per NFR organizers. That count includes a hunting and outdoor expo held alongside. No 2026 figure yet. Admission is free. It runs during the National Finals Rodeo. Expect more routine traveler medical calls, falls and fatigue in large halls, busier EDs, and rideshare and taxi shortages near the Convention Center. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">cowboy-christmas-2026-12-03</guid>
-      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Clark] National Finals Rodeo, Las Vegas (Clark County), Dec 3-12, 2026 (Confidence: Moderate)</title>
-      <link>https://www.8newsnow.com/news/local-news/wrangler-nfr-sets-new-attendance-record-in-las-vegas/amp/</link>
-      <description>Last year's official total was 175,846 over 10 performances, about 17,584 per night. No 2026 figure yet. Expect nightly crowds at the Thomas &amp; Mack Center, more traveler medical calls and intoxication, busier EDs, and rideshare and taxi shortages near UNLV and the Strip. Cowboy Christmas runs the same 10 days at the Convention Center. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">nfr-2026-12-03</guid>
-      <pubDate>Sat, 10 Oct 2026 17:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Clark] Jason Aldean and Luke Bryan Double Down Tour at Allegiant Stadium, Las Vegas (Clark County), Dec 11, 2026 (Attendance figures unable to confirm)</title>
-      <link>https://www.allegiantstadium.com/events/detail/double-down-tour-26</link>
-      <description>No attendance figure found. The venue lists the date and openers only. Stadium concerts of this size can pass the Clark threshold, so the event is included. Expect more routine traveler medical calls, intoxication calls, busier EDs near the stadium, and rideshare and taxi shortages after the show. It falls during the National Finals Rodeo run. (Attendance figures unable to confirm)</description>
-      <guid isPermaLink="false">aldean-bryan-allegiant-2026-12-11</guid>
-      <pubDate>Tue, 13 Oct 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Rural] Snowflake Festival and Parade of Lights, Elko (Elko County), Dec 12, 2026 (Attendance figures unable to confirm)</title>
-      <link>https://www.elkonevada.com/snowflake-festival</link>
-      <description>No attendance figure found. The downtown festival runs noon to 5 pm with a parade at 5:30 pm. Elko needs 2,000 to qualify. Expect cold exposure, falls on icy streets, and slower ambulance access downtown. (Attendance figures unable to confirm)</description>
-      <guid isPermaLink="false">elko-snowflake-festival-2026-12-12</guid>
-      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Washoe] Reno Santa Crawl, Reno (Washoe County), Dec 12, 2026 (Confidence: Moderate)</title>
-      <link>https://travelnevada.com/events/reno-santa-pub-crawl/</link>
-      <description>Alcohol-centered, half threshold applied. The organizer says 15,000 to 20,000 Santas take part each year, for 1 evening (8 pm to 2 am, 35+ downtown stops). Travel Nevada promotes more than 20,000. Neither is a 2026 count. Expect intoxication, alcohol poisoning, falls, assaults and impaired driving calls, busier downtown EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">reno-santa-crawl-2026-12-12</guid>
-      <pubDate>Tue, 13 Oct 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Clark] Raiders vs. Chargers at Allegiant Stadium, Las Vegas (Clark County), Dec 13, 2026 (Confidence: Moderate)</title>
-      <link>https://www.raiders.com/news/game-by-game-breakdown-raiders-2026-schedule-release-nfl-allegiant-stadium</link>
-      <description>Venue capacity is about 65,000 for 1 day. NFL games use about 62,500 fixed seats, per Las Vegas Stadium Authority documents reported by the Review-Journal. This is venue capacity, not a game count. The game falls the day after the Aldean and Luke Bryan stadium show and during National Finals Rodeo week. Expect more routine traveler medical calls, busier EDs, and rideshare and taxi shortages after the game. Restaurants will be crowded. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">raiders-chargers-2026-12-13</guid>
-      <pubDate>Tue, 20 Oct 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Clark] Raiders vs. Broncos at Allegiant Stadium, Las Vegas (Clark County), Dec 20, 2026 (Confidence: Moderate)</title>
@@ -93,7 +51,7 @@
     <item>
       <title>[Clark] New Year's Eve on the Strip, Las Vegas (Clark County), Dec 31, 2026-Jan 1, 2027 (Confidence: Moderate)</title>
       <link>https://www.reviewjournal.com/business/tourism/record-crowds-expected-in-las-vegas-for-americas-party-kickoff-3599683/</link>
-      <description>The LVCVA forecast about 345,000 visitors for last year's celebration over 2 days. That is last year's figure. No 2026 forecast found. Expect road closures on and near the Strip, delayed ambulance transport, more intoxication and cold night exposure calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
+      <description>The LVCVA forecast about 345,000 visitors for last year's celebration over 2 days. That is last year's figure. No 2026 forecast found. The Las Vegas Bowl at Allegiant Stadium (12:45 pm) and a Golden Knights home game fall the same day. Expect road closures on and near the Strip, delayed ambulance transport, more intoxication and cold night exposure calls, busier EDs, and rideshare and taxi shortages. (Confidence: Moderate)</description>
       <guid isPermaLink="false">nye-las-vegas-2026-12-31</guid>
       <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
     </item>
@@ -173,6 +131,13 @@
       <description>Close to 117,000 registrants in total over 3 days, per NAHB's release for the 2026 show in Orlando. That is last year's figure. No 2027 figure yet. The International Builders' Show and Kitchen and Bath Industry Show return to the Las Vegas Convention Center and will now stay in Las Vegas each year. Expect more routine traveler medical calls, busier EDs, crowded restaurants, and rideshare and taxi shortages near the Convention Center. (Confidence: Moderate)</description>
       <guid isPermaLink="false">design-construction-week-2027-02-02</guid>
       <pubDate>Tue, 08 Dec 2026 13:53:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Rural] Pahrump Hot Air Rally in the Valley, Pahrump (Nye County), expected Feb 12-14, 2027 (Attendance figures unable to confirm)</title>
+      <link>https://travelnevada.com/event/pahrump-hot-air-rally-in-the-valley/</link>
+      <description>No attendance figure found. Organizers report strong turnout in 2026 but publish no count. 2027 dates are not posted. The rally has run on Valentine's weekend at Petrack Park, which points to Feb 12-14. Entry is free. Pahrump has 44,738 residents (2020 Census), so it needs 2,000 to qualify. Expect early morning cold exposure, more routine visitor medical calls, crowded roads near Petrack Park, and added demand on Pahrump EMS. The nearest full hospitals are in Las Vegas. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">pahrump-hot-air-rally-2027-02-12</guid>
+      <pubDate>Tue, 15 Dec 2026 13:55:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
