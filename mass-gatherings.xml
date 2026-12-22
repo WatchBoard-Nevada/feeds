@@ -5,7 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:53:53 +0000</lastBuildDate>
     <item>
       <title>[Rural] The Polar Express Train Ride (V&amp;T Railway), Carson City (Carson City), select dates Nov 19-Dec 23, 2026 (Confidence: Moderate)</title>
       <link>https://thenevadaindependent.com/article/vt-polar-express-photos</link>
@@ -28,16 +28,9 @@
       <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Clark] Raiders vs. Broncos at Allegiant Stadium, Las Vegas (Clark County), Dec 20, 2026 (Confidence: Moderate)</title>
-      <link>https://www.visitlasvegas.com/experience/post/the-raiders-schedule-release-is-here/</link>
-      <description>Venue capacity is about 65,000 for 1 day. NFL games use about 62,500 fixed seats, per Las Vegas Stadium Authority documents reported by the Review-Journal. This is venue capacity, not a game count. Expect more routine traveler medical calls, busier EDs near the stadium, cold evening exposure, and rideshare and taxi shortages after the game. Restaurants will be crowded. (Confidence: Moderate)</description>
-      <guid isPermaLink="false">raiders-broncos-2026-12-20</guid>
-      <pubDate>Tue, 27 Oct 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[Clark] Raiders vs. Titans at Allegiant Stadium, Las Vegas (Clark County), Dec 27, 2026 (Confidence: Moderate)</title>
       <link>https://www.raiders.com/news/game-by-game-breakdown-raiders-2026-schedule-release-nfl-allegiant-stadium</link>
-      <description>Venue capacity is about 65,000 for 1 day. NFL games use about 62,500 fixed seats, per Las Vegas Stadium Authority documents reported by the Review-Journal. This is venue capacity, not a game count. Expect more routine traveler medical calls, busier EDs near the stadium, cold evening exposure, and rideshare and taxi shortages after the game. Restaurants will be crowded in holiday week. (Confidence: Moderate)</description>
+      <description>Venue capacity is about 65,000 for 1 day. NFL games use about 62,500 fixed seats, per Las Vegas Stadium Authority documents reported by the Review-Journal. This is venue capacity, not a game count. Kickoff is 1:05 pm. Expect more routine traveler medical calls, busier EDs near the stadium, and rideshare and taxi shortages after the game. Restaurants will be crowded in holiday week. (Confidence: Moderate)</description>
       <guid isPermaLink="false">raiders-titans-2026-12-27</guid>
       <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
     </item>
@@ -57,8 +50,8 @@
     </item>
     <item>
       <title>[Rural] New Year's Eve in Stateline, Stateline (Douglas County), Dec 31, 2026-Jan 1, 2027 (Attendance figures unable to confirm)</title>
-      <link>https://www.carsonnow.org/?p=203907</link>
-      <description>No current figure found. The sheriff called last year's casino corridor crowd average for recent years. Stateline has 595 residents (2020 Census), so a 500-person crowd passes the 25 percent rule. Expect intoxication, assaults, falls on ice, cold exposure, impaired driving, US 50 congestion, and slower ambulance access. (Attendance figures unable to confirm)</description>
+      <link>https://www.recordcourier.com/news/2026/dec/21/authorities-prepare-for-new-years-at-stateline/</link>
+      <description>No current figure found. The Douglas County Sheriff's Office expects large crowds in the casino corridor and is adding officers for a three-day weekend, per the Record-Courier. Glass and metal containers are banned Dec 31-Jan 1. Stateline has 595 residents (2020 Census), so a 500-person crowd passes the 25 percent rule. Expect intoxication, assaults, falls on ice, cold exposure, impaired driving, US 50 congestion, and slower ambulance access. (Attendance figures unable to confirm)</description>
       <guid isPermaLink="false">stateline-nye-2026-12-31</guid>
       <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
     </item>
@@ -70,11 +63,32 @@
       <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[Rural] Roughy Top Gun Invitational Xtreme Bulls, Fallon (Churchill County), Dec 31, 2026 (Attendance figures unable to confirm)</title>
+      <link>https://visitfallonnevada.com/events/roughy-top-gun-invitational-xtreme-bulls/</link>
+      <description>No attendance figure found. The New Year's Eve bull riding show is at Rafter 3C Arena. Last year's seats sold out and late arrivals stood, per the Fallon Post. Fallon has 9,327 residents (2020 Census), so it needs 2,000 to qualify. Expect rider injuries, intoxication calls, cold exposure, impaired driving, and added demand on Banner Churchill Community Hospital and local EMS. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">fallon-top-gun-bull-riding-2026-12-31</guid>
+      <pubDate>Tue, 22 Dec 2026 13:53:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Rural] Xtreme International Ice Racing, Stateline (Douglas County), Jan 2, 2027 (Attendance figures unable to confirm)</title>
+      <link>https://www.tahoeblueeventcenter.com/events/detail/xtreme-international-ice-racing-1</link>
+      <description>No attendance figure found. The motorcycle ice races are at Tahoe Blue Event Center at 6 pm on the holiday weekend. Stateline has 595 residents (2020 Census), so a 500-person crowd passes the 25 percent rule. Expect more routine visitor medical calls, falls on icy walks and lots, US 50 congestion, and crowded restaurants. Nearby hospitals are small. (Attendance figures unable to confirm)</description>
+      <guid isPermaLink="false">ice-racing-stateline-2027-01-02</guid>
+      <pubDate>Tue, 22 Dec 2026 13:53:53 +0000</pubDate>
+    </item>
+    <item>
       <title>[Clark] CES 2027, Las Vegas (Clark County), Jan 6-9, 2027 (Confidence: Moderate)</title>
       <link>https://www.ces.tech/press-releases/ces-2026-audit-shows-four-percent-growth-in-participation-as-innovators-showed-up-in-las-vegas</link>
       <description>About 148,392 total attendees over 4 days, per the audited count for the 2026 show from the organizer. That is last year's figure. No 2027 figure yet. Expect more routine traveler medical calls, busier EDs, crowded restaurants, and rideshare and taxi shortages near the Convention Center and the Strip. (Confidence: Moderate)</description>
       <guid isPermaLink="false">ces-2027-01-06</guid>
       <pubDate>Tue, 10 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Rural] Tahoe Knight Monsters vs. Tulsa Oilers, Stateline (Douglas County), Jan 8-10, 2027 (Confidence: Moderate)</title>
+      <link>https://insidetherink.com/echl-history-tahoe-knight-monsters/</link>
+      <description>About 11,000 in total over 3 games in 3 days. That is last season's average of 3,681 per game, per Inside the Rink, times 3 games. It is not a count for these games. Games are at Tahoe Blue Event Center. Stateline has 595 residents (2020 Census). The crowd passes both the 2,000 mark and the 25 percent rule. Expect more routine visitor medical calls, falls on icy walks and lots, US 50 congestion, and crowded restaurants. Nearby hospitals are small. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">knight-monsters-tulsa-2027-01-08</guid>
+      <pubDate>Tue, 22 Dec 2026 13:53:53 +0000</pubDate>
     </item>
     <item>
       <title>[Washoe] Reno Outdoor and Adventure Expo, Reno (Washoe County), Jan 14-17, 2027 (Attendance figures unable to confirm)</title>
@@ -85,8 +99,8 @@
     </item>
     <item>
       <title>[Rural] Fire and Ice Winter Festival, Ely (White Pine County), Jan 15-17, 2027 (Attendance figures unable to confirm)</title>
-      <link>https://travelnevada.com/events/fire-ice-winter-festival/</link>
-      <description>No attendance figure found. The festival runs the third weekend of January each year. 2027 dates are not yet posted. Events are in Ely and at Cave Lake State Park, with a fireworks train and ice sports. Ely has 3,924 residents (2020 Census), so a 981-person total passes the 25 percent rule. Expect cold exposure, falls on ice, and added demand on William Bee Ririe Hospital and local EMS. (Attendance figures unable to confirm)</description>
+      <link>https://elynevada.net/fire-and-ice-winter-festival/</link>
+      <description>No attendance figure found. The 2027 dates are now posted. The fireworks train runs Jan 16. Ice contests and a second fireworks show are at Cave Lake State Park on Jan 17. Ely has 3,924 residents (2020 Census), so a 981-person total passes the 25 percent rule. Expect cold exposure, falls on ice, and added demand on William Bee Ririe Hospital and local EMS. (Attendance figures unable to confirm)</description>
       <guid isPermaLink="false">ely-fire-and-ice-2027-01-15</guid>
       <pubDate>Tue, 08 Dec 2026 13:53:00 +0000</pubDate>
     </item>
@@ -107,9 +121,16 @@
     <item>
       <title>[Clark] College Football Playoff National Championship and fan events, Las Vegas (Clark County), Jan 22-25, 2027 (Confidence: Moderate)</title>
       <link>https://www.ktnv.com/sports/las-vegas-gears-up-to-host-college-football-playoff-what-to-know-about-events-traffic-plans</link>
-      <description>Organizers expect about 65,000 at the title game at Allegiant Stadium on Jan 25 and about 30,000 at CFP Fan Central at the Convention Center West Hall Jan 22-24, per KTNV. That is about 95,000 visits over 4 days. A free music festival at Grand Prix Plaza runs Jan 23-24, a 5K and 10K runs on the Strip Jan 24, and a 35,000-person tailgate opens at 10 am on game day. Expect more routine traveler medical calls, intoxication calls, busier EDs, road closures near the stadium, and rideshare and taxi shortages. It follows SHOT Show and World of Concrete week. (Confidence: Moderate)</description>
+      <description>Organizers expect about 65,000 at the title game at Allegiant Stadium on Jan 25 and about 30,000 at CFP Fan Central at the Convention Center West Hall Jan 22-24, per KTNV. A free music festival at Grand Prix Plaza on Jan 23-24 expects about 20,000, per News 3. That is about 115,000 visits in total over 4 days. Some people will attend more than one event. A 5K and 10K run is on the Strip Jan 24, and a 35,000-person tailgate opens at 10 am on game day. Expect more routine traveler medical calls, intoxication calls, busier EDs, road closures near the stadium, and rideshare and taxi shortages. It follows SHOT Show and World of Concrete week. (Confidence: Moderate)</description>
       <guid isPermaLink="false">cfp-national-championship-2027-01-22</guid>
       <pubDate>Tue, 01 Dec 2026 13:54:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Rural] Tahoe Knight Monsters vs. Allen Americans, Stateline (Douglas County), Jan 22-24, 2027 (Confidence: Moderate)</title>
+      <link>https://insidetherink.com/echl-history-tahoe-knight-monsters/</link>
+      <description>About 11,000 in total over 3 games in 3 days. That is last season's average of 3,681 per game, per Inside the Rink, times 3 games. It is not a count for these games. Games are at Tahoe Blue Event Center. Stateline has 595 residents (2020 Census). The crowd passes both the 2,000 mark and the 25 percent rule. Expect more routine visitor medical calls, falls on icy walks and lots, US 50 congestion, and crowded restaurants. Nearby hospitals are small. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">knight-monsters-allen-2027-01-22</guid>
+      <pubDate>Tue, 22 Dec 2026 13:53:53 +0000</pubDate>
     </item>
     <item>
       <title>[Clark] Winter Las Vegas Market, Las Vegas (Clark County), Jan 24-28, 2027 (Attendance figures unable to confirm)</title>
@@ -133,11 +154,32 @@
       <pubDate>Tue, 08 Dec 2026 13:53:00 +0000</pubDate>
     </item>
     <item>
-      <title>[Rural] Pahrump Hot Air Rally in the Valley, Pahrump (Nye County), expected Feb 12-14, 2027 (Attendance figures unable to confirm)</title>
-      <link>https://travelnevada.com/event/pahrump-hot-air-rally-in-the-valley/</link>
-      <description>No attendance figure found. Organizers report strong turnout in 2026 but publish no count. 2027 dates are not posted. The rally has run on Valentine's weekend at Petrack Park, which points to Feb 12-14. Entry is free. Pahrump has 44,738 residents (2020 Census), so it needs 2,000 to qualify. Expect early morning cold exposure, more routine visitor medical calls, crowded roads near Petrack Park, and added demand on Pahrump EMS. The nearest full hospitals are in Las Vegas. (Attendance figures unable to confirm)</description>
-      <guid isPermaLink="false">pahrump-hot-air-rally-2027-02-12</guid>
-      <pubDate>Tue, 15 Dec 2026 13:55:00 +0000</pubDate>
+      <title>[Washoe] Sheep Show (Wild Sheep Foundation), Reno (Washoe County), Feb 3-6, 2027 (Confidence: Moderate)</title>
+      <link>https://www.americanhunter.org/content/hunting-show-attendance-shattering-records/</link>
+      <description>15,038 people in total entered the exhibit hall over 3 expo days at the 2026 show, per American Hunter. That is last year's figure. No 2027 figure yet. This is the 50th show. The expo hall at the Reno-Sparks Convention Center is open Feb 4-6. Feb 3 is a range day. Expect more routine traveler medical calls, winter travel delays, crowded restaurants, and rideshare and taxi shortages near the convention center. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">sheep-show-reno-2027-02-03</guid>
+      <pubDate>Tue, 22 Dec 2026 13:53:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Rural] Tahoe Knight Monsters vs. Rapid City Rush, Stateline (Douglas County), Feb 5-7, 2027 (Confidence: Moderate)</title>
+      <link>https://insidetherink.com/echl-history-tahoe-knight-monsters/</link>
+      <description>About 11,000 in total over 3 games in 3 days. That is last season's average of 3,681 per game, per Inside the Rink, times 3 games. It is not a count for these games. Games are at Tahoe Blue Event Center. Stateline has 595 residents (2020 Census). The crowd passes both the 2,000 mark and the 25 percent rule. Expect more routine visitor medical calls, falls on icy walks and lots, US 50 congestion, and crowded restaurants. Nearby hospitals are small. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">knight-monsters-rapid-city-2027-02-05</guid>
+      <pubDate>Tue, 22 Dec 2026 13:53:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Rural] Devil Made Me Do It Saloon Crawl, Virginia City (Storey County), Feb 13, 2027 (Confidence: Moderate)</title>
+      <link>https://visitvirginiacitynv.com/wp-content/uploads/2026/03/complete-packet.pdf</link>
+      <description>Nearly 400 tickets were sold for the 2026 crawl over 1 day, per Virginia City Tourism Commission minutes. That is last year's figure, counted shortly before the event. Alcohol-centered, half threshold applied. Virginia City has 787 residents (2020 Census), so a 250-person crowd passes the 12.5 percent rule. Expect intoxication-related calls, falls on steep and icy walks, cold exposure, impaired driving on mountain roads, and slower ambulance access. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">devil-saloon-crawl-virginia-city-2027-02-13</guid>
+      <pubDate>Tue, 22 Dec 2026 13:53:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Rural] Tahoe Knight Monsters vs. Idaho Steelheads, Stateline (Douglas County), Feb 19-21, 2027 (Confidence: Moderate)</title>
+      <link>https://insidetherink.com/echl-history-tahoe-knight-monsters/</link>
+      <description>About 11,000 in total over 3 games in 3 days. That is last season's average of 3,681 per game, per Inside the Rink, times 3 games. It is not a count for these games. Games are at Tahoe Blue Event Center. Stateline has 595 residents (2020 Census). The crowd passes both the 2,000 mark and the 25 percent rule. Expect more routine visitor medical calls, falls on icy walks and lots, US 50 congestion, and crowded restaurants. Nearby hospitals are small. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">knight-monsters-idaho-2027-02-19</guid>
+      <pubDate>Tue, 22 Dec 2026 13:53:53 +0000</pubDate>
     </item>
   </channel>
 </rss>

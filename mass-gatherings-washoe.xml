@@ -5,7 +5,7 @@
     <link>https://watchboard-nevada.github.io/feeds/mass-gatherings-washoe.xml</link>
     <description>Large upcoming events that may raise EMS call volume and hospital demand. Updated weekly. Each item shows a confidence level for its attendance figure.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:53:53 +0000</lastBuildDate>
     <item>
       <title>New Year's Eve in Downtown Reno, Reno (Washoe County), Dec 31, 2026-Jan 1, 2027 (Attendance figures unable to confirm)</title>
       <link>https://www.visitrenotahoe.com/articles/new-years-eve-in-reno</link>
@@ -19,6 +19,13 @@
       <description>No attendance figure found. The 60th annual show fills the Reno-Sparks Convention Center for 4 days with the Reno RV Show, Off-Road and Motorsports Expo, and Overland Expo. The organizer calls it Northern Nevada's largest event of its kind. Expect more routine visitor medical calls, falls in large halls, and crowded roads and restaurants near the convention center. (Attendance figures unable to confirm)</description>
       <guid isPermaLink="false">reno-outdoor-adventure-expo-2027-01-14</guid>
       <pubDate>Tue, 08 Dec 2026 13:53:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sheep Show (Wild Sheep Foundation), Reno (Washoe County), Feb 3-6, 2027 (Confidence: Moderate)</title>
+      <link>https://www.americanhunter.org/content/hunting-show-attendance-shattering-records/</link>
+      <description>15,038 people in total entered the exhibit hall over 3 expo days at the 2026 show, per American Hunter. That is last year's figure. No 2027 figure yet. This is the 50th show. The expo hall at the Reno-Sparks Convention Center is open Feb 4-6. Feb 3 is a range day. Expect more routine traveler medical calls, winter travel delays, crowded restaurants, and rideshare and taxi shortages near the convention center. (Confidence: Moderate)</description>
+      <guid isPermaLink="false">sheep-show-reno-2027-02-03</guid>
+      <pubDate>Tue, 22 Dec 2026 13:53:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
